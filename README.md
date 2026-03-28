@@ -19,9 +19,14 @@ We built **TimeBuddy** to solve these issues directly and give students the tool
 
 ## 🎯 Who is it for?
 - **Primary Audience:** Students
-- **Age Group:** 14-24
+- **Accessible to Everyone:** While designed with students in mind, anyone looking to improve their focus and time management can benefit from using it!
+- **Age Group:** 14-24 (and up)
 - **Education Level:** High School, College, and beyond
 - **Target Income Group:** Built with accessibility in mind (Nil income barrier)
+
+## 🚀 About This Project
+
+This app represents the culmination of 6-8 months of dedicated learning in Swift and iOS development. I built TimeBuddy as a way to apply my new skills to a real-world use case—solving a genuine problem that affects students and professionals alike, creating something practical, polished, and ready for everyday use.
 
 ## ✨ Features
 - **Tasks & Dashboards**: Clear visibility into all pending academic work.
