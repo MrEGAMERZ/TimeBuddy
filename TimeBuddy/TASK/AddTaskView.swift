@@ -22,7 +22,7 @@ struct AddTaskView: View {
                     colors: [
                         Color(hex: "667eea").opacity(0.03),
                         Color(hex: "764ba2").opacity(0.03),
-                        Color.white
+                        Color.tbPageBackground
                     ],
                     startPoint: .topLeading,
                     endPoint: .bottomTrailing
@@ -293,7 +293,7 @@ struct ModernInputCard<Content: View>: View {
         .padding(20)
         .background(Color(.systemBackground))
         .cornerRadius(20)
-        .shadow(color: .black.opacity(0.06), radius: 12, x: 0, y: 4)
+        .shadow(color: Color.tbCardShadow, radius: 12, x: 0, y: 4)
     }
 }
 

@@ -37,6 +37,7 @@ struct FocusModeView: View {
                 }
                 .padding()
             }
+            .background(Color(.systemBackground))
             .navigationTitle("Focus Mode")
             .sheet(isPresented: $showStartSheet) {
                 StartFocusSheet()
@@ -191,7 +192,7 @@ struct ActiveTimerCard: View {
         }
         .background(Color(.systemBackground))
         .cornerRadius(20)
-        .shadow(color: .black.opacity(0.1), radius: 10, x: 0, y: 5)
+        .shadow(color: Color.tbCardShadow, radius: 10, x: 0, y: 5)
     }
     
     private func formatTime(_ seconds: Int) -> String {
@@ -245,7 +246,7 @@ struct StartTimerCard: View {
             .padding(.vertical, 40)
             .background(Color(.systemBackground))
             .cornerRadius(20)
-            .shadow(color: .black.opacity(0.1), radius: 10, x: 0, y: 5)
+            .shadow(color: Color.tbCardShadow, radius: 10, x: 0, y: 5)
         }
     }
 }
@@ -303,7 +304,7 @@ struct TodaySummaryCard: View {
         .padding(20)
         .background(Color(.systemBackground))
         .cornerRadius(16)
-        .shadow(color: .black.opacity(0.05), radius: 8, x: 0, y: 4)
+        .shadow(color: Color.tbCardShadow, radius: 8, x: 0, y: 4)
     }
 }
 
@@ -427,7 +428,7 @@ struct WeeklyFocusChart: View {
         .padding(20)
         .background(Color(.systemBackground))
         .cornerRadius(16)
-        .shadow(color: .black.opacity(0.05), radius: 8, x: 0, y: 4)
+        .shadow(color: Color.tbCardShadow, radius: 8, x: 0, y: 4)
     }
 }
 
@@ -516,7 +517,7 @@ struct WeeklyFocusChart: View {
         .padding(20)
         .background(Color(.systemBackground))
         .cornerRadius(16)
-        .shadow(color: .black.opacity(0.05), radius: 8, x: 0, y: 4)
+        .shadow(color: Color.tbCardShadow, radius: 8, x: 0, y: 4)
     }
 }
  **/
@@ -551,7 +552,7 @@ struct RecentSessionsList: View {
         .padding(20)
         .background(Color(.systemBackground))
         .cornerRadius(16)
-        .shadow(color: .black.opacity(0.05), radius: 8, x: 0, y: 4)
+        .shadow(color: Color.tbCardShadow, radius: 8, x: 0, y: 4)
     }
 }
 

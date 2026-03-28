@@ -14,7 +14,7 @@ struct TermsOfServiceView: View {
                     colors: [
                         Color(hex: "667eea").opacity(0.05),
                         Color(hex: "764ba2").opacity(0.05),
-                        Color.white
+                        Color.tbPageBackground
                     ],
                     startPoint: .topLeading,
                     endPoint: .bottomTrailing

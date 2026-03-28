@@ -179,7 +179,7 @@ struct EmailVerificationView: View {
                 .padding(30)
                 .background(Color(.systemBackground))
                 .cornerRadius(30)
-                .shadow(color: .black.opacity(0.1), radius: 20, x: 0, y: -5)
+                .shadow(color: Color.tbCardShadow, radius: 20, x: 0, y: -5)
                 
                 Spacer()
             }

@@ -30,7 +30,7 @@ struct HomeView: View {
                     colors: [
                         Color(hex: "667eea").opacity(0.05),
                         Color(hex: "764ba2").opacity(0.05),
-                        Color.white
+                        Color.tbPageBackground
                     ],
                     startPoint: .topLeading,
                     endPoint: .bottomTrailing
@@ -206,7 +206,7 @@ struct WelcomeHeaderCard: View {
         .padding(20)
         .background(Color(.systemBackground))
         .cornerRadius(24)
-        .shadow(color: .black.opacity(0.06), radius: 16, x: 0, y: 4)
+        .shadow(color: Color.tbCardShadow, radius: 16, x: 0, y: 4)
     }
 }
 
@@ -249,7 +249,7 @@ struct TaskSectionCard: View {
         .padding(20)
         .background(Color(.systemBackground))
         .cornerRadius(24)
-        .shadow(color: .black.opacity(0.06), radius: 16, x: 0, y: 4)
+        .shadow(color: Color.tbCardShadow, radius: 16, x: 0, y: 4)
         .drawingGroup()
     }
 }
@@ -425,7 +425,7 @@ struct EmptyTasksView: View {
         .padding(.vertical, 60)
         .background(Color(.systemBackground))
         .cornerRadius(24)
-        .shadow(color: .black.opacity(0.06), radius: 16, x: 0, y: 4)
+        .shadow(color: Color.tbCardShadow, radius: 16, x: 0, y: 4)
     }
 }
 

@@ -14,7 +14,7 @@ struct PrivacyPolicyView: View {
                     colors: [
                         Color(hex: "667eea").opacity(0.05),
                         Color(hex: "764ba2").opacity(0.05),
-                        Color.white
+                        Color.tbPageBackground
                     ],
                     startPoint: .topLeading,
                     endPoint: .bottomTrailing
@@ -183,10 +183,10 @@ struct PolicySection: View {
 #elseif os(macOS)
         .background(Color(nsColor: .windowBackgroundColor))
 #else
-        .background(Color.white)
+        .background(Color.tbPageBackground)
 #endif
         .cornerRadius(16)
-        .shadow(color: .black.opacity(0.05), radius: 8, x: 0, y: 4)
+        .shadow(color: Color.tbCardShadow, radius: 8, x: 0, y: 4)
         .padding(.horizontal, 20)
     }
 }

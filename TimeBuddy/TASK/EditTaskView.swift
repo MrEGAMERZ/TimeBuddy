@@ -36,7 +36,7 @@ struct EditTaskView: View {
                     colors: [
                         Color(hex: "667eea").opacity(0.03),
                         Color(hex: "764ba2").opacity(0.03),
-                        Color.white
+                        Color.tbPageBackground
                     ],
                     startPoint: .topLeading,
                     endPoint: .bottomTrailing

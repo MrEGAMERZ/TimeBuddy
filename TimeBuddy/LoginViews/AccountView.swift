@@ -74,7 +74,7 @@ struct AccountView: View {
                     }
                     .background(Color(.systemBackground))
                     .cornerRadius(16)
-                    .shadow(color: .black.opacity(0.05), radius: 10, x: 0, y: 2)
+                    .shadow(color: Color.tbCardShadow, radius: 10, x: 0, y: 2)
                     
                     // Logout Button
                     Button(action: {
@@ -91,7 +91,7 @@ struct AccountView: View {
                         .padding()
                         .background(Color(.systemBackground))
                         .cornerRadius(16)
-                        .shadow(color: .black.opacity(0.05), radius: 10, x: 0, y: 2)
+                        .shadow(color: Color.tbCardShadow, radius: 10, x: 0, y: 2)
                     }
                     
                     // App Version

@@ -279,14 +279,14 @@ struct SignupView: View {
                                     Text("Continue with Google")
                                         .font(.system(size: 16, weight: .semibold))
                                 }
-                                .foregroundColor(.black)
+                                .foregroundColor(.primary)
                                 .frame(maxWidth: .infinity)
                                 .padding()
-                                .background(Color.white)
+                                .background(Color.tbSecondaryFill)
                                 .cornerRadius(12)
                                 .overlay(
                                     RoundedRectangle(cornerRadius: 12)
-                                        .stroke(Color.gray.opacity(0.3), lineWidth: 1)
+                                        .stroke(Color(.separator).opacity(0.5), lineWidth: 1)
                                 )
                             }
                             .disabled(isLoading)
@@ -311,9 +311,9 @@ struct SignupView: View {
                             .padding(.bottom, 20)
                         }
                         .padding(30)
-                        .background(.white)
+                        .background(Color(.systemBackground))
                         .cornerRadius(30)
-                        .shadow(color: .black.opacity(0.1), radius: 20, x: 0, y: -5)
+                        .shadow(color: Color.tbCardShadow, radius: 20, x: 0, y: -5)
                     }
                 }
             }

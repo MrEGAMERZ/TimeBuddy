@@ -129,7 +129,7 @@ struct ProfileView: View {
         .padding(.vertical, 32)
         .background(Color(.systemBackground))
         .cornerRadius(20)
-        .shadow(color: .black.opacity(0.05), radius: 10, x: 0, y: 5)
+        .shadow(color: Color.tbCardShadow, radius: 10, x: 0, y: 5)
     }
     
     // MARK: - Stats Section
@@ -207,7 +207,7 @@ struct ProfileView: View {
             }
             .background(Color(.systemBackground))
             .cornerRadius(16)
-            .shadow(color: .black.opacity(0.05), radius: 8, x: 0, y: 4)
+            .shadow(color: Color.tbCardShadow, radius: 8, x: 0, y: 4)
         }
     }
     
@@ -276,7 +276,7 @@ struct ProfileView: View {
             }
             .background(Color(.systemBackground))
             .cornerRadius(16)
-            .shadow(color: .black.opacity(0.05), radius: 8, x: 0, y: 4)
+            .shadow(color: Color.tbCardShadow, radius: 8, x: 0, y: 4)
         }
     }
     
@@ -370,7 +370,7 @@ struct StatCard: View {
         .padding(.vertical, 20)
         .background(Color(.systemBackground))
         .cornerRadius(16)
-        .shadow(color: .black.opacity(0.05), radius: 8, x: 0, y: 4)
+        .shadow(color: Color.tbCardShadow, radius: 8, x: 0, y: 4)
         .scaleEffect(isPressed ? 0.95 : 1.0)
         .animation(.spring(response: 0.3, dampingFraction: 0.6), value: isPressed)
         .onTapGesture {

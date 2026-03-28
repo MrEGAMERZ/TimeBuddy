@@ -16,7 +16,7 @@ struct AboutView: View {
                     colors: [
                         Color(hex: "667eea").opacity(0.05),
                         Color(hex: "764ba2").opacity(0.05),
-                        Color.white
+                        Color.tbPageBackground
                     ],
                     startPoint: .topLeading,
                     endPoint: .bottomTrailing
@@ -73,7 +73,7 @@ struct AboutView: View {
                         .padding(20)
                         .background(Color(.systemBackground))
                         .cornerRadius(16)
-                        .shadow(color: .black.opacity(0.05), radius: 8, x: 0, y: 4)
+                        .shadow(color: Color.tbCardShadow, radius: 8, x: 0, y: 4)
                         .padding(.horizontal, 20)
                         
                         // About Text
@@ -101,7 +101,7 @@ struct AboutView: View {
                         .padding(20)
                         .background(Color(.systemBackground))
                         .cornerRadius(20)
-                        .shadow(color: .black.opacity(0.05), radius: 12, x: 0, y: 4)
+                        .shadow(color: Color.tbCardShadow, radius: 12, x: 0, y: 4)
                         .padding(.horizontal, 20)
                         
                         // Links Section
@@ -206,7 +206,7 @@ struct LinkButton: View {
             .padding(16)
             .background(Color(.systemBackground))
             .cornerRadius(12)
-            .shadow(color: .black.opacity(0.05), radius: 8, x: 0, y: 4)
+            .shadow(color: Color.tbCardShadow, radius: 8, x: 0, y: 4)
         }
     }
 }
